@@ -1,7 +1,7 @@
 Summary:	Simple frontend for the MPD Media Player Daemon, for use with g15daemon
 Name:		g15mpd
 Version:	1.0.0
-Release:	10
+Release:	11
 License:	GPLv2+
 Group:		Sound
 Url:		https://g15daemon.sourceforge.net/
