@@ -47,8 +47,8 @@ Caveats:
 
 %prep
 %setup -q
-%patch0 -p0
-%patch1 -p1
+%patch 0 -p0
+%patch 1 -p1
 
 %build
 autoreconf -fi
